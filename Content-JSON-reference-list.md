@@ -3,7 +3,7 @@ CONTENT JSON REFERENCE LIST
 This page describes all jsons used in the content folder. These jsons are mainly used to display dynamic resources.
 
 Single-sessions jsons:
-```json
+```
 {
     "title": <title-name>,
     "date": <date>|"",
